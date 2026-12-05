@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <h2 align="center">Screenshots</h2>
 
 <table align="center">
