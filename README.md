@@ -64,8 +64,3 @@ cd dots-mango
     <tr><td><code>Super</code> + <code>M</code></td><td>Quit Mango</td></tr>
   </tbody>
 </table>
-
-=======
-# dots-mango
-Very minimalistic dotfiles for MangoWM.
->>>>>>> cfb1fcb08a0fbd3cb4326e08a6e17204122b43b1
